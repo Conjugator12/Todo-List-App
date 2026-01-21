@@ -1,0 +1,149 @@
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background 0.5s ease, color 0.5s;
+}
+
+.container{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 300px;
+    text-align: center;
+    transition: background 0.5s ease, color 0.5s;
+}
+
+h1{
+    margin-bottom: 20px;
+    color: #333;
+}
+
+#taskCounter{
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #666;
+}
+
+input{
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    background-color: #74ebd5;
+    color: #333;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #ACB6E5;
+    color: white;
+}
+
+#task-list{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#task-list li{
+    background: #f9f9f9;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+#task-list li:hover{
+    background: #e0f7fa;
+}
+
+.done{
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Animations */
+.fade-in{
+    opacity: 0;
+    transform: translateY(-10px);
+    animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-out{
+    animation: fadeOut 0.5s forwards;
+}
+
+@keyframes fadeOut{
+    to{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+}
+
+/* Dark Mode Styles */
+body.dark-mode{
+    background: linear-gradient(to right, #232526, #414345);
+    color: #f0f0f0;
+}
+
+body.dark-mode .container{
+    background: #2c2c2c;
+    color: #f0f0f0;
+}
+
+body.dark-mode h1{
+    color: #f0f0f0;
+}
+
+body.dark-mode #taskCounter{
+    color: #ccc;
+}
+
+body.dark-mode input{
+    background: #3a3a3a;
+    color: #f0f0f0;
+    border-color: #555;
+}
+
+body.dark-mode #task-list li{
+    background: #3a3a3a;
+}
+
+body.dark-mode #task-list li:hover{
+    background: #505050;
+}
+
+body.dark-mode button{
+    background-color: #555;
+    color: #f0f0f0;
+}
+
+body.dark-mode button:hover{
+    background: #777;
+}
